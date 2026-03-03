@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Tasks</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="tasks-page">
+  <a href="index.html" class="back-button">Back to form</a>
+  <div class="todo-container">
+    <h1>Your Tasks</h1>
+    <div class="filter-tasks">
+      <label>Show:
+        <select id="filterSelect">
+          <option value="all">All</option>
+          <option value="completed">Completed</option>
+          <option value="pending">Pending</option>
+        </select>
+      </label>
+    </div>
+    <ul id="taskList">
+    </ul>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
